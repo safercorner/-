@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ركن صافر للتجارة</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+/* Navbar */
+nav {
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    position:fixed;
+    width:100%;
+    top:0;
+    backdrop-filter: blur(10px);
+    background: rgba(0,0,0,0.3);
+}
+
+nav h2 {
+    color:#f97316;
+}
+
+nav a {
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* Hero */
+.hero {
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+    background: radial-gradient(circle,#1e3a5f,#020617);
+}
+
+.hero h1 {
+    font-size:50px;
+}
+
+.hero p {
+    margin:15px 0;
+    color:#ccc;
+}
+
+.btn {
+    background:#f97316;
+    padding:15px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.btn:hover {
+    background:#ea580c;
+    transform:scale(1.05);
+}
+
+/* Sections */
+section {
+    padding:80px 20px;
+    text-align:center;
+}
+
+/* Services */
+.services {
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    transition:0.3s;
+}
+
+.card:hover {
+    transform:translateY(-10px);
+    background: rgba(255,255,255,0.1);
+}
+
+/* Contact */
+.contact-box {
+    background:#111827;
+    padding:30px;
+    border-radius:15px;
+}
+
+/* WhatsApp */
+.whatsapp {
+    position:fixed;
+    bottom:25px;
+    left:25px;
+    background:#25D366;
+    padding:15px;
+    border-radius:50%;
+    font-size:22px;
+    text-decoration:none;
+    color:white;
+}
+
+/* Footer */
+footer {
+    background:#020617;
+    padding:20px;
+    text-align:center;
+    color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<h2>ركن صافر</h2>
+<div>
+<a href="#">الرئيسية</a>
+<a href="#">الخدمات</a>
+<a href="#">تواصل</a>
+</div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+<h1>ركن صافر للتجارة</h1>
+<p>كل ما تحتاجه في البناء والكهرباء والورش في مكان واحد</p>
+<a href="https://wa.me/967780959949" class="btn">اطلب الآن عبر واتساب</a>
+</div>
+
+<!-- About -->
+<section>
+<h2>من نحن</h2>
+<p>
+نقدم أفضل مواد البناء والكهرباء والدهانات ومستلزمات الورش 
+وأدوات الأمن والسلامة بجودة عالية وأسعار تنافسية.
+</p>
+</section>
+
+<!-- Services -->
+<section>
+<h2>خدماتنا</h2>
+
+<div class="services">
+<div class="card">🧱 مواد البناء</div>
+<div class="card">⚡ الكهرباء</div>
+<div class="card">🎨 الدهانات</div>
+<div class="card">🔧 أدوات الورش</div>
+<div class="card">🦺 الأمن والسلامة</div>
+</div>
+
+</section>
+
+<!-- Contact -->
+<section>
+<h2>تواصل معنا</h2>
+
+<div class="contact-box">
+<p>📞 780959949 - 711444959</p>
+<p>📧 munef.business@gmail.com</p>
+<p>📍 مأرب - اليمن</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 ركن صافر للتجارة - جميع الحقوق محفوظة</p>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/967780959949" class="whatsapp">💬</a>
+
+</body>
+</html>
